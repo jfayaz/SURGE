@@ -13,4 +13,4 @@ Download the code from the following Dropbox link
 
 Reference:
 
-    Jawad Fayaz, Saiphuran Prommijit, Sergio Ruiz, and Rodrigo Astroza (under-review). "Learning earthquake source observability from causal early-warning station graphs".
+    Jawad Fayaz, Sergio Ruiz, and Rodrigo Astroza (under-review). "More Stations or More Seconds? Real-Time Earthquake Source Observability with Physics-Informed Bayesian Graph Learning".
